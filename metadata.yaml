@@ -4,6 +4,7 @@ desc: 把公众号文章、新闻、网页读成「标题 + 正文」再交给�
 help: 直接发链接，或者说「帮我看看这篇」再贴链接；也可以 /读文章 <链接>。要她念摘要时她会自己决定压多少
 version: 0.1.2
 author: zexuan604
+repo: https://github.com/f4890d/astrbot_plugin_dafeiyu_readlink
 support_platforms:
   - aiocqhttp
   - weixin_oc
