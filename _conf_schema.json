@@ -1,0 +1,8 @@
+{
+  "enable": {
+    "type": "bool",
+    "description": "启用读链接",
+    "default": true,
+    "hint": "关掉后 read_link 工具和 /读文章 都只回一句「开关关着」，不联网、不读"
+  }
+}

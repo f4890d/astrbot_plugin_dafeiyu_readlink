@@ -1,0 +1,11 @@
+name: astrbot_plugin_dafeiyu_readlink
+display_name: 读链接
+desc: 把公众号文章、新闻、网页读成「标题 + 正文」再交给她。她真读到才说读过，读不到就照实说；一次最多三篇，正文超长会标「只看到前面一段」，不补摘要；拿到「参数错误」「请在微信客户端打开」这类拦截页、或正文为空的页面，会明说没读到，不当成文章
+help: 直接发链接，或者说「帮我看看这篇」再贴链接；也可以 /读文章 <链接>。要她念摘要时她会自己决定压多少
+version: 0.1.2
+author: zexuan604
+support_platforms:
+  - aiocqhttp
+  - weixin_oc
+  - bluewhale
+  - webchat
